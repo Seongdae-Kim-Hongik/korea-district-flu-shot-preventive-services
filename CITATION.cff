@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code: Is adult influenza vaccination higher in Korean districts with more contact with preventive services?"
+authors:
+  - family-names: Kim
+    given-names: Seongdae
+    affiliation: Hongik University
+    orcid: "https://orcid.org/0000-0002-1525-0091"
+version: 1.0.0
+doi: 10.5281/zenodo.24626917
+license: MIT
+repository-code: "https://github.com/Seongdae-Kim-Hongik/korea-district-flu-shot-preventive-services"

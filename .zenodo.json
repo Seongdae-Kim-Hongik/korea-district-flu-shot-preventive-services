@@ -1,0 +1,20 @@
+{
+ "title": "Analysis code: Is adult influenza vaccination higher in Korean districts with more contact with preventive services?",
+ "upload_type": "software",
+ "creators": [
+  {
+   "name": "Kim, Seongdae",
+   "affiliation": "Hongik University",
+   "orcid": "0000-0002-1525-0091"
+  }
+ ],
+ "license": "MIT",
+ "version": "1.0.0",
+ "keywords": [
+  "influenza vaccination",
+  "small-area estimation",
+  "Fay-Herriot",
+  "INLA",
+  "Korea"
+ ]
+}
